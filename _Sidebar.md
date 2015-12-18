@@ -1,3 +1,3 @@
-testing
-GPS
-mavlink
+* GPS
+* mavlink
+
