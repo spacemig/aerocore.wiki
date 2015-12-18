@@ -22,6 +22,12 @@ to relay the mavlink information to your computer running QGC use mavlink-socket
 mavlink-socket 192.168.152.200 /dev/ttyO1 115200
 ```
 
+after installing mavlink-socket 
+```
+smart install mavlink-socket
+```
+it will actually run as a regular daemon to relay the information to your computer. To change the default IP address go to /etc/mavlink-socket.conf
+
 # Technical Info 
 [AeroCore schematics](https://pubs.gumstix.com/boards/AEROCORE/)
 
