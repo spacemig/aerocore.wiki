@@ -7,8 +7,9 @@ Use an Overo or DuoVero COM attached to the AeroCore. Transmit MAVLink data via 
 
 To check if you have incoming mavlink data from the M4 on the duovero
 ```
-screen /dev/tty01 115200
+screen /dev/ttyO1 115200
 ```
+notice that /dev/ttyO1 is with a capital 'o' (ohh) not '0' (zero)
 to stop screen type crtl+a+\
 
 # Technical Info 
