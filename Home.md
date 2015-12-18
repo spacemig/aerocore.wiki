@@ -1,7 +1,7 @@
 Welcome to the aerocore wiki! Here you will find (some) information to complement the user manuals available for the [aerocore 2 for overo](https://store.gumstix.com/aerocore-2-for-overo.html) or [aerocore 2 for duovero](https://store.gumstix.com/aerocore-2-for-duovero.html). The Aerocore 1 has been discontinued but there will be some info on it as well. Feel free to contribute to this wiki.
 
 
-# Typical setup
+# Typical setup to fly with the aerocore
 
 Use an Overo or DuoVero COM attached to the AeroCore. Transmit MAVLink data via WiFi to a laptop running QGroundControl. 
 
@@ -40,5 +40,5 @@ references:
 - http://dev.px4.io/index.html (new)
 - https://pixhawk.org/dev/start (old)
 - http://gumstix.8.x6.nabble.com/
-# Typical setup to fly the aerocore
+
 
