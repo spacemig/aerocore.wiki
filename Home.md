@@ -18,8 +18,16 @@ no! check this reply from Andrew Smith on the [px4users](https://groups.google.c
 "Currently you can't flash the AeroCore using QGroundControl (need to use OpenOCD) but it will communicate to QGroundControl similar to a Pixhawk" on May 2014
 
 ## aerocore 2 buzzer won't stop
+
+connect the micro usb cable to the M4 port and use PUTTY or some other program to allow you to connect to the serial port. Once connected to the NUTTX shell type
+```
+tone_alarm stop
+```
+
 check here to hear the sounds and what they mean
 http://copter.ardupilot.com/wiki/common-sounds-pixhawkpx4/
+
+
 
 references:
 - [Aerocore 2 complains about low power mode](http://gumstix.8.x6.nabble.com/Aerocore-2-complains-about-low-power-mode-td4970491.html)
