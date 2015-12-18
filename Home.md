@@ -1,4 +1,4 @@
-Welcome to the aerocore wiki! Here you will find (some) information to complement the aerocore user manual available from the [gumstix website](https://store.gumstix.com/aerocore-2-for-overo.html)
+Welcome to the aerocore wiki! Here you will find (some) information to complement the user manuals available for the [aerocore 2 for overo](https://store.gumstix.com/aerocore-2-for-overo.html) or [aerocore 2 for duovero](https://store.gumstix.com/aerocore-2-for-duovero.html)
 
 # Typical setup to fly the aerocore
 
