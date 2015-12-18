@@ -1,4 +1,4 @@
-The aerocore can interface with the PRE-GO GPS also sold from gumstix. There are two models available the [PRE-GO](https://store.gumstix.com/prego.html) with submeter precision and the [PRE-GO](https://store.gumstix.com/prego-ppp.html)
+The aerocore can interface with the PRE-GO GPS also sold from gumstix. There are two models available the [PRE-GO](https://store.gumstix.com/prego.html) and the [PRE-GO PPP](https://store.gumstix.com/prego-ppp.html) with submeter precision.
 
 ![](https://store.gumstix.com/media/catalog/product/cache/1/thumbnail/75x/9df78eab33525d08d6e5fb8d27136e95/i/m/image_882.jpg)
 # Technical Information
