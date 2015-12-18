@@ -37,7 +37,7 @@ gps status
 
 with GPS connected to connector 9 [1] pg 1 
 
-![Aerocore 2 map](/images/aerocore2map.png)
+![Aerocore 2 map](https://raw.githubusercontent.com/spacemig/aerocore/master/images/aerocore2map.png)
 
 ```
 nsh> gps status
