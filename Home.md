@@ -3,7 +3,7 @@ Welcome to the aerocore wiki! Here you will find (some) information to complemen
 
 # Typical setup to fly with the aerocore
 
-Use an Overo or DuoVero COM attached to the AeroCore. Transmit MAVLink data via WiFi to a laptop running QGroundControl. 
+Use an Overo or DuoVero COM attached to the AeroCore. Transmit MAVLink data via WiFi to a laptop running QGroundControl. For more information check [here](http://gumstix.8.x6.nabble.com/Gumstix-Duovero-UART-usage-td4970497.html)
 
 # Technical Info 
 [AeroCore schematics](https://pubs.gumstix.com/boards/AEROCORE/)
