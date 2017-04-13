@@ -1,6 +1,16 @@
-# 1. Overview
+# Overview
 
 The Duovero on the Aerocore uses the Yocto system. The gumstix packages for the Yocto project are in https://packages.gumstix.com/ (Poky 1.6 (Daisy), ...)
+
+# 1. Build the duovero console image
+
+To build dizzy use Ubuntu (virtual box works) and follow the instructions in
+https://github.com/gumstix/yocto-manifest 
+
+resources
+* http://www.jumpnowtek.com/yocto/Duovero-Systems-with-Yocto.html 
+
+After you have created the sd card boot it and let's work on setting it up.
 
 Poky uses **smart** as the package manager (software installer) 
 
@@ -14,6 +24,8 @@ Here are some example commands
     $ smart channel --remove url0-duovero
 
 # 2. Setup Wifi
+
+To setup the wifi follow the steps
 
      $ vim /etc/wpa_supplicant/wpa_supplicant-wlan0.conf # add your credentials
      $ systemctl enable systemd-networkd
@@ -139,3 +151,28 @@ it's installed in
 compile a program with Eigen3
 
     $g++ -std=c++11 -I/usr/include/eigen3 testeigen.cpp -o testeigen
+
+
+# Create user
+
+$ useradd <user>
+
+add <user> to sudoers
+
+$ visudo
+
+add the line
+<user> ALL=(ALL:ALL) ALL
+
+
+# Check EABI
+
+$ readelf -h /usr/lib/libstdc++.so.6.0.20
+
+it should show something like
+ Flags:                             0x5000202, has entry point, Version5 EABI, soft-float ABI
+
+$ readelf -A /usr/lib/libstdc++.so.6.0.20    
+
+there should be a tag Tag_ABI_VFP_args: VFP registers (since there is not, it's assumed we don't have hard fp)
+
