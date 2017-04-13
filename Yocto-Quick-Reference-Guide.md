@@ -1,14 +1,21 @@
-The duovero on the Aerocore uses the Tocto system Poky 1.6 (Daisy)
+The Duovero on the Aerocore uses the Yocto system Poky 1.6 (Daisy)
 check the gumstix packages https://packages.gumstix.com/
 
-Poky uses smart as the package manager
+Poky uses **smart** as the package manager (software installer) 
 
-$ smart update
+Here are some example commands 
+
+`$ smart update
+
 $ smart channel --show
+
 $ smart channel --add https://packages.gumstix.com/daisy
+
 $ smart install packagegroup-core-sdk #for gcc/g++
+
 $ smart channel --disable url0-duovero
-$ smart channel --remove url0-duovero
+
+$ smart channel --remove url0-duovero`
 
 
 Wifi
