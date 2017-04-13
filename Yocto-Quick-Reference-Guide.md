@@ -1,7 +1,6 @@
-# Overview
+# 1. Overview
 
-The Duovero on the Aerocore uses the Yocto system Poky 1.6 (Daisy)
-check the gumstix packages https://packages.gumstix.com/
+The Duovero on the Aerocore uses the Yocto system. The gumstix packages for the Yocto project are in https://packages.gumstix.com/ (Poky 1.6 (Daisy), ...)
 
 Poky uses **smart** as the package manager (software installer) 
 
@@ -14,32 +13,13 @@ Here are some example commands
     $ smart channel --disable url0-duovero
     $ smart channel --remove url0-duovero
 
-Resources
-* https://pixhawk.org
-* https://groups.google.com/forum/#!forum/px4users 
-* https://www.dronecode.org/software/current-projects
-
-
-Relevant forums threads
-* DiyDrones: Gumstix releases PX4-compatible Linux flight controller board http://diydrones.com/profiles/blog/show?id=705844%3ABlogPost%3A1624739&xg_source=activity&page=3#comments
-* Px4users: How do I make upload for aerocore?
-https://groups.google.com/forum/#!msg/px4users/ILaIWneyB9g/Ttied8cdfm8J 
-* Aerocore firmware questions 
-https://groups.google.com/forum/#!topic/px4users/DQoLW3rMiUU 
-* AeroCore buzzer unstoppable
-http://gumstix.8.x6.nabble.com/AeroCore2-td4969629i20.html 
-
-
 # 2. Setup Wifi
-
-for
-Poky (Yocto Project Reference Distro) 1.7.2 duovero (dizzy)
 
      $ vim /etc/wpa_supplicant/wpa_supplicant-wlan0.conf # add your credentials
      $ systemctl enable systemd-networkd
      $ reboot
 
-the wifi should work now
+the wifi should work now.
 
 other commands for debugging wifi issues
 
@@ -53,44 +33,7 @@ resources
 * https://wiki.archlinux.org/index.php/Wireless_network_configuration 
 
 
-
-
-
-
-# Synchronize date/time (NTPD)
-
-To update the date and time on the duovero
-
-    $ ntpdate -u pool.ntp.org
-
-Activate the NTP service at boot:
-
-    $ systemctl enable ntpd
-
-Start the NTP service:
-
-    $ systemctl start ntpd
-
-The NTP configuration is in the /etc/ntp.conf file.
-
-     $ systemctl stop ntpd
-     $ ntpdate 0.north-america.pool.ntp.org # or pool.ntp.org
-     $ systemctl start ntpd
-
-
-# Install Eigen3
-
-    $ smart install eigen
-
-it's installed in
-    /usr/include/eigen3/
-
-compile a program with Eigen3
-
-    $g++ -std=c++11 -I/usr/include/eigen3 testeigen.cpp -o testeigen
-
-
-# SSH/SFTP
+# 3. Setup SSH/SFTP
 
 Install SSH
 
@@ -155,3 +98,35 @@ try to install all the symlinks you may need
 * cpp-symlinks
 * gcc-symlinks
 * g++-symlinks
+
+# Synchronize date/time (NTPD)
+
+To update the date and time on the duovero
+
+    $ ntpdate -u pool.ntp.org
+
+Activate the NTP service at boot:
+
+    $ systemctl enable ntpd
+
+Start the NTP service:
+
+    $ systemctl start ntpd
+
+The NTP configuration is in the /etc/ntp.conf file.
+
+     $ systemctl stop ntpd
+     $ ntpdate 0.north-america.pool.ntp.org # or pool.ntp.org
+     $ systemctl start ntpd
+
+
+# Install Eigen3
+
+    $ smart install eigen
+
+it's installed in
+    /usr/include/eigen3/
+
+compile a program with Eigen3
+
+    $g++ -std=c++11 -I/usr/include/eigen3 testeigen.cpp -o testeigen
