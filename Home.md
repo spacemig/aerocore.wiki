@@ -63,5 +63,17 @@ references:
 - http://dev.px4.io/index.html (new)
 - https://pixhawk.org/dev/start (old)
 - http://gumstix.8.x6.nabble.com/
+* https://pixhawk.org
+* https://groups.google.com/forum/#!forum/px4users 
+* https://www.dronecode.org/software/current-projects
 
+
+Relevant forums threads
+* DiyDrones: Gumstix releases PX4-compatible Linux flight controller board http://diydrones.com/profiles/blog/show?id=705844%3ABlogPost%3A1624739&xg_source=activity&page=3#comments
+* Px4users: How do I make upload for aerocore?
+https://groups.google.com/forum/#!msg/px4users/ILaIWneyB9g/Ttied8cdfm8J 
+* Aerocore firmware questions 
+https://groups.google.com/forum/#!topic/px4users/DQoLW3rMiUU 
+* AeroCore buzzer unstoppable
+http://gumstix.8.x6.nabble.com/AeroCore2-td4969629i20.html 
 
