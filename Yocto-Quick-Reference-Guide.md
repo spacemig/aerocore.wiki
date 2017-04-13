@@ -26,6 +26,11 @@ other commands for debugging wifi issues
     $ iw dev wlan0 scan
     $ dmesg | grep wifi
     $ ip link show wlan0
+   
+start the eth0
+
+    $ ifup eth0
+
 
 resources
 * http://gumstix.8.x6.nabble.com/Cannot-bring-up-WiFi-with-Gumstix-Overo-td4969765.html
@@ -100,6 +105,10 @@ try to install all the symlinks you may need
 * g++-symlinks
 
 # Synchronize date/time (NTPD)
+
+install NTP
+
+     $ smart install ntp
 
 To update the date and time on the duovero
 
