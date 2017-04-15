@@ -1,10 +1,17 @@
 # Overview
 
-The Duovero on the Aerocore uses the Yocto system. The gumstix packages for the Yocto project are in https://packages.gumstix.com/ (Poky 1.6 (Daisy), ...)
+The Duovero on the Aerocore uses the Yocto system. The gumstix packages for the Yocto project can be found in https://packages.gumstix.com/ 
+
+The list of yocto releases are
+* fido  - 1.8
+* dizzy - 1.7
+* daisy - 1.6
+* dora  - 1.5
+* dylan - 1.4
 
 # 1. Build the duovero console image
 
-To build dizzy use Ubuntu (virtual box works) and follow the instructions in
+To build an SD card image use Ubuntu (you can install one in a [VirtualBox](https://www.virtualbox.org/wiki/Downloads)) and follow the instructions in
 https://github.com/gumstix/yocto-manifest 
 
 resources
