@@ -21,6 +21,12 @@ I recommend currently using the "daisy" because it contains gcc 4.8.1
 
      $ smart channel --add https://packages.gumstix.com/daisy
 
+If you have an old image of the yocto (say like 1.4 dylan) then you can upgrade by executing
+
+     $ smart channel upgrade
+
+This will take a long time, so you may want to consider creating a new SD card instead?
+
 # 1. Build the duovero console image
 
 To build an SD card image use Ubuntu (you can install one in a [VirtualBox](https://www.virtualbox.org/wiki/Downloads)) and follow the instructions in
