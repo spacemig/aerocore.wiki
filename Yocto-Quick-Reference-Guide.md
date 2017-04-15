@@ -9,10 +9,17 @@ The list of yocto releases are
 * 1.5 dora 
 * 1.4 dylan
 
-you can check the yocto version that built your image after you boot your Duovero using the console. 
+you can check the yocto version that built your image after you boot your Duovero using the console. Another way of checking is by looking at the yocto channels used: 
+
+      $ smart channel --show
 
 You might have to add the repositories for a specific version. To do this execute the command
-$ smart channel --add https://packages.gumstix.com/<yocto-release> 
+
+     $ smart channel --add https://packages.gumstix.com/<yocto-release> 
+
+I recommend currently using the "daisy" because it contains gcc 4.8.1 
+
+     $ smart channel --add https://packages.gumstix.com/daisy
 
 # 1. Build the duovero console image
 
