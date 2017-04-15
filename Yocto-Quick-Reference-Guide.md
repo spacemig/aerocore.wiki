@@ -3,11 +3,11 @@
 The Duovero on the Aerocore uses the Yocto system. The gumstix packages for the Yocto project can be found in https://packages.gumstix.com/ 
 
 The list of yocto releases are
-* fido  - 1.8
-* dizzy - 1.7
-* daisy - 1.6
-* dora  - 1.5
-* dylan - 1.4
+* 1.8 fido
+* 1.7 dizzy
+* 1.6 daisy
+* 1.5 dora 
+* 1.4 dylan
 
 # 1. Build the duovero console image
 
