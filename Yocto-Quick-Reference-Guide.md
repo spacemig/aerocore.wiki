@@ -9,6 +9,11 @@ The list of yocto releases are
 * 1.5 dora 
 * 1.4 dylan
 
+you can check the yocto version that built your image after you boot your Duovero using the console. 
+
+You might have to add the repositories for a specific version. To do this execute the command
+$ smart channel --add https://packages.gumstix.com/<yocto-release> 
+
 # 1. Build the duovero console image
 
 To build an SD card image use Ubuntu (you can install one in a [VirtualBox](https://www.virtualbox.org/wiki/Downloads)) and follow the instructions in
