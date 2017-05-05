@@ -204,4 +204,8 @@ there should be a tag Tag_ABI_VFP_args: VFP registers (since there is not, it's 
 # mavlink
 
 to disable mavlink from starting up
+
 `systemctl disable foo.service`
+
+references
+https://github.com/gumstix/meta-gumstix-extras/tree/dizzy/recipes-extended/mavlink-socket/files
