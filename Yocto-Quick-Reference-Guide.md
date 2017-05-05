@@ -201,3 +201,7 @@ $ readelf -A /usr/lib/libstdc++.so.6.0.20
 
 there should be a tag Tag_ABI_VFP_args: VFP registers (since there is not, it's assumed we don't have hard fp)
 
+# mavlink
+
+to disable mavlink from starting up
+`systemctl disable foo.service`
