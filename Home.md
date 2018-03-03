@@ -2,6 +2,6 @@ Welcome to the aerocore wiki! Here you will find (some) information to complemen
 
 I've moved the documentation to a google doc to make collaboration easier. [Click Here](https://docs.google.com/document/d/1hcthKjHkwm_NGpzgIS1005lOCeS_mXsNxhF6cu6qNSs/edit?usp=sharing)
 
-![Aerocore](https://www.gumstix.com/images/aerocore-dropshadow.png)
+[![Aerocore](https://www.gumstix.com/images/aerocore-dropshadow.png)](https://docs.google.com/document/d/1hcthKjHkwm_NGpzgIS1005lOCeS_mXsNxhF6cu6qNSs/edit?usp=sharing)
 
 This wiki will be discontinued!
